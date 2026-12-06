@@ -1151,6 +1151,7 @@ final class format_tiles_courselib_test extends \advanced_testcase {
         global $DB;
 
         $this->resetAfterTest(true);
+        $this->setAdminUser();
 
         $generator = $this->getDataGenerator();
         $category = $generator->create_category();
